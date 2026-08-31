@@ -1,0 +1,20 @@
+# Netlify Configuration for Folktech AI LLC Static Site
+# This configuration publishes the static site from /netlify-site/
+
+[build]
+  publish = "netlify-site"
+  
+# Redirect rules
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 404
+
+# Headers for security
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    X-XSS-Protection = "1; mode=block"
+    Referrer-Policy = "strict-origin-when-cross-origin"

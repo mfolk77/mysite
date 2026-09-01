@@ -58,7 +58,7 @@ python3 -m http.server 8000
 - No per-seat pricing language
 
 ### Products
-1. **Serena Business** - Organizations, consultative, not per-seat
+1. **Serena Business** - Infrastructure, not per-seat
 2. **Serena** - Free Mac app, no account, local-only
 3. **Jake** - Home first-response (coming soon)
 4. **FTAI** - Developer inference engine
